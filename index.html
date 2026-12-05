@@ -90,7 +90,7 @@
          <h2 class="section-title">معلومات التواصل المباشر</h2>
          <div class="info-cards">
           <h3>رقم الواتساب</h3>
-          <p>+20 1130569656</p>
+          <p>201130569656+</p>
           </div>
           <div class="info-cards">
              <h3>البريد الالكتروني</h3>
@@ -103,15 +103,45 @@
           </div>
 
     </section>
+<div class="coach-vip-box" onclick="openWaModal()">
+    <div class="pulse-icon">💬</div>
+    <div class="coach-vip-info">
+        <span class="vip-title">رقم الكابتن المباشر</span>
+        <span class="vip-number">201130569656+</span>
+    </div>
+    <span class="vip-badge">تواصل فوري</span>
+</div>
+<div id="waModal" class="wa-modal-overlay">
+    <div class="wa-modal-box">
+        <span class="wa-close-btn" onclick="closeWaModal()">&times;</span>
+        <h3>ابدأ رحلة التغيير مع الكوتش 🔥</h3>
+        <p>اكتب اسمك وهدفك عشان نجهز لك خطتك وتحولك على الواتساب فوراً</p>
+        
+        <input type="text" id="clientName" placeholder="اكتب اسمك بالكامل...">
+        
+        <select id="clientGoal">
+            <option value="" disabled selected>اختر هدفك الأساسي...</option>
+            <option value="تضخيم عضلي (زيادة وزن)">تضخيم عضلي (زيادة وزن)</option>
+            <option value="تنشيف وحرق دهون">تنشيف وحرق دهون</option>
+            <option value="زيادة لياقة بدنية وقوة">زيادة لياقة بدنية وقوة</option>
+            <option value="تأهيل وإصابات">تأهيل وإصابات</option>
+        </select>
+
+        <button onclick="sendToWhatsapp()" class="wa-submit-btn">
+            إرسال والتحدث عبر واتساب 💬
+        </button>
+    </div>
+</div>
+
 
 </section>
 <section id="contact" class="contact-section">
   <h2 class="section-title">تواصل معي وابدا التغيير </h2>
-  <form  class="contact-form">
-     <input type="text" name="الاسم-بالكامل" placeholder="الاسم بالكامل " required>
+  <form class="contact-form">
+     <input type="text"  name="الاسم-بالكامل" placeholder="الاسم بالكامل " required>
      <input type="tel" name="رقم-الواتساب" placeholder="رقم الواتساب "  required>
      <input type="text" name="الهدف" placeholder="هدفك (تضخيم,تنشيف,لياقه....)" required>
-     <button type="submit" class="cta-btn">ارسال البيانات</button>
+     <button type="submit" class="cta-btn" >ارسال البيانات</button>
 
   </form>
 </section>
@@ -123,6 +153,14 @@
 
 
 </footer>
+
+
+<script src="script.js"></script>
+<script>
+document.querySelector('.coach-vip-box').onclick = function() {
+    window.open('https://wa.me/201130569656?text=السلام عليكم كوتش عبده، حابب أستفسر عن التدريب والاشتراك', '_blank');
+};
+</script>
 
 
 
